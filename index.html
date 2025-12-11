@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Pilas Convertidas</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Pilas Convertidas</h1>
+
+        <label>Valor:</label>
+        <input type="number" id="valor" placeholder="Digite um valor">
+
+        <label>Moeda de origem:</label>
+        <select id="origem">
+            <option value="BRL">Real (BRL)</option>
+            <option value="USD">Dólar (USD)</option>
+            <option value="EUR">Euro (EUR)</option>
+        </select>
+
+        <label>Moeda de destino:</label>
+        <select id="destino">
+            <option value="BRL">Real (BRL)</option>
+            <option value="USD">Dólar (USD)</option>
+            <option value="EUR">Euro (EUR)</option>
+        </select>
+
+        <button onclick="converter()">Converter</button>
+
+        <h2>Resultado</h2>
+        <p id="resultado"></p>
+
+        <h2>Lista de conversões (1 a 10)</h2>
+        <div id="lista"></div>
+    </div>
+
+    <script src="/js/script.js"></script>
+</body>
+</html>
